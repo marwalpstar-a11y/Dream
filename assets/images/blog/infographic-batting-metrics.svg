@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 390" width="100%" height="100%" style="background:#080c14; border-radius:16px; font-family:'Plus Jakarta Sans', system-ui, sans-serif;">
+  <rect width="900" height="390" rx="16" fill="#0a0e1c" stroke="rgba(250,204,21,0.35)" stroke-width="2"/>
+  <text x="450" y="42" text-anchor="middle" fill="#facc15" font-size="21" font-weight="800">CRICKET BATTING STATISTICS FORMULA MATRIX</text>
+  <text x="450" y="68" text-anchor="middle" fill="#94a3b8" font-size="13">Evaluating True Player Impact Across Test, ODI, and T20 Exchange Markets</text>
+
+  <!-- Card 1: Batting Average -->
+  <g transform="translate(40, 100)">
+    <rect width="256" height="250" rx="12" fill="#0f172a" stroke="#3b82f6" stroke-width="1.5"/>
+    <text x="128" y="34" text-anchor="middle" fill="#60a5fa" font-size="16" font-weight="800">BATTING AVERAGE</text>
+    <rect x="20" y="52" width="216" height="44" rx="8" fill="#1e3a8a"/>
+    <text x="128" y="79" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="700">Total Runs / Times Out</text>
+    <text x="20" y="124" fill="#cbd5e1" font-size="12">• Measures consistency &amp; wicket value</text>
+    <text x="20" y="148" fill="#cbd5e1" font-size="12">• Not-Out innings raise denominator</text>
+    <text x="20" y="172" fill="#cbd5e1" font-size="12">• Test Elite: 50+ | ODI Elite: 45+</text>
+    <text x="20" y="196" fill="#cbd5e1" font-size="12">• T20 Benchmark: 32+ (with high SR)</text>
+    <text x="128" y="232" text-anchor="middle" fill="#93c5fd" font-size="11" font-weight="700">Best For: Player Runs Fancy &amp; Anchors</text>
+  </g>
+
+  <!-- Card 2: Strike Rate -->
+  <g transform="translate(322, 100)">
+    <rect width="256" height="250" rx="12" fill="#0f172a" stroke="#10b981" stroke-width="1.5"/>
+    <text x="128" y="34" text-anchor="middle" fill="#34d399" font-size="16" font-weight="800">STRIKE RATE (SR)</text>
+    <rect x="20" y="52" width="216" height="44" rx="8" fill="#065f46"/>
+    <text x="128" y="79" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="700">(Runs / Balls Faced) &times; 100</text>
+    <text x="20" y="124" fill="#cbd5e1" font-size="12">• Measures scoring tempo &amp; pressure</text>
+    <text x="20" y="148" fill="#cbd5e1" font-size="12">• Powerplay vs Death SR splits matter</text>
+    <text x="20" y="172" fill="#cbd5e1" font-size="12">• ODI Elite: 95+ | T20 Elite: 145+</text>
+    <text x="20" y="196" fill="#cbd5e1" font-size="12">• Boundary % &amp; Dot-Ball % link to SR</text>
+    <text x="128" y="232" text-anchor="middle" fill="#a7f3d0" font-size="11" font-weight="700">Best For: Powerplay &amp; 6-Over Sessions</text>
+  </g>
+
+  <!-- Card 3: Partnership Analytics -->
+  <g transform="translate(604, 100)">
+    <rect width="256" height="250" rx="12" fill="#0f172a" stroke="#facc15" stroke-width="1.5"/>
+    <text x="128" y="34" text-anchor="middle" fill="#facc15" font-size="16" font-weight="800">PARTNERSHIPS</text>
+    <rect x="20" y="52" width="216" height="44" rx="8" fill="#854d0e"/>
+    <text x="128" y="79" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="700">Runs Added + Run Rate</text>
+    <text x="20" y="124" fill="#cbd5e1" font-size="12">• Left-Right batting pair breaks rhythm</text>
+    <text x="20" y="148" fill="#cbd5e1" font-size="12">• Tracks collapse risk after wicket 1</text>
+    <text x="20" y="172" fill="#cbd5e1" font-size="12">• 50+ stand flips live match odds fast</text>
+    <text x="20" y="196" fill="#cbd5e1" font-size="12">• Crucial in "Fall of Next Wicket" lines</text>
+    <text x="128" y="232" text-anchor="middle" fill="#fef08a" font-size="11" font-weight="700">Best For: Live Odds Swing &amp; Trading</text>
+  </g>
+</svg>

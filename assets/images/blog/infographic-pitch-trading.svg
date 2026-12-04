@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" width="100%" height="100%" style="background:#080c14; border-radius:16px; font-family:'Plus Jakarta Sans', system-ui, sans-serif;">
+  <rect width="900" height="400" rx="16" fill="#0a0e1c" stroke="rgba(250,204,21,0.35)" stroke-width="2"/>
+  <text x="450" y="42" text-anchor="middle" fill="#facc15" font-size="21" font-weight="800">TYPES OF CRICKET PITCHES: TRADING &amp; SESSION PAR MATRIX</text>
+  <text x="450" y="68" text-anchor="middle" fill="#94a3b8" font-size="13">How Soil Surface Dictates T20 Par Scores, Bounce &amp; Match Odds Volatility</text>
+
+  <!-- Flat Batting Pitch -->
+  <g transform="translate(40, 100)">
+    <rect width="256" height="260" rx="12" fill="#0f172a" stroke="#10b981" stroke-width="1.5"/>
+    <rect width="256" height="42" rx="12" fill="#065f46"/>
+    <text x="128" y="27" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="800">FLAT / BATTING TRACK</text>
+    <text x="20" y="70" fill="#34d399" font-size="12" font-weight="700">Soil: Rolled Red Clay / Hard Pan</text>
+    <text x="20" y="96" fill="#cbd5e1" font-size="12">• T20 Par Score: 195 - 220+</text>
+    <text x="20" y="120" fill="#cbd5e1" font-size="12">• 6-Over Powerplay: 56 - 65 Runs</text>
+    <text x="20" y="144" fill="#cbd5e1" font-size="12">• Bounce: True &amp; Consistent</text>
+    <text x="20" y="168" fill="#cbd5e1" font-size="12">• Chasing Win Bias: 62% (Dew)</text>
+    <rect x="18" y="192" width="220" height="50" rx="8" fill="#064e3b"/>
+    <text x="128" y="213" text-anchor="middle" fill="#a7f3d0" font-size="11" font-weight="700">TRADING BIAS:</text>
+    <text x="128" y="231" text-anchor="middle" fill="#ffffff" font-size="11">YES on Sessions | Back Chaser</text>
+  </g>
+
+  <!-- Green Seam Pitch -->
+  <g transform="translate(322, 100)">
+    <rect width="256" height="260" rx="12" fill="#0f172a" stroke="#3b82f6" stroke-width="1.5"/>
+    <rect width="256" height="42" rx="12" fill="#1e40af"/>
+    <text x="128" y="27" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="800">GREEN / SEAM PITCH</text>
+    <text x="20" y="70" fill="#60a5fa" font-size="12" font-weight="700">Surface: Live Grass + Moisture</text>
+    <text x="20" y="96" fill="#cbd5e1" font-size="12">• T20 Par Score: 145 - 165</text>
+    <text x="20" y="120" fill="#cbd5e1" font-size="12">• 6-Over Powerplay: 36 - 44 Runs</text>
+    <text x="20" y="144" fill="#cbd5e1" font-size="12">• Movement: Lateral Seam &amp; Swing</text>
+    <text x="20" y="168" fill="#cbd5e1" font-size="12">• Key Phase: Overs 1-6 New Ball</text>
+    <rect x="18" y="192" width="220" height="50" rx="8" fill="#1e3a8a"/>
+    <text x="128" y="213" text-anchor="middle" fill="#bfdbfe" font-size="11" font-weight="700">TRADING BIAS:</text>
+    <text x="128" y="231" text-anchor="middle" fill="#ffffff" font-size="11">NOT on Early PP | Lay Favorite Early</text>
+  </g>
+
+  <!-- Dusty Spin Pitch -->
+  <g transform="translate(604, 100)">
+    <rect width="256" height="260" rx="12" fill="#0f172a" stroke="#facc15" stroke-width="1.5"/>
+    <rect width="256" height="42" rx="12" fill="#854d0e"/>
+    <text x="128" y="27" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="800">DUSTY / SPIN TURNER</text>
+    <text x="20" y="70" fill="#facc15" font-size="12" font-weight="700">Soil: Dry Cracked Black Clay</text>
+    <text x="20" y="96" fill="#cbd5e1" font-size="12">• T20 Par Score: 135 - 155</text>
+    <text x="20" y="120" fill="#cbd5e1" font-size="12">• Middle Overs (7-15): 5.8 RPO</text>
+    <text x="20" y="144" fill="#cbd5e1" font-size="12">• Grip &amp; Turn: Variable Low Bounce</text>
+    <text x="20" y="168" fill="#cbd5e1" font-size="12">• Bat First Bias: 64% (Deteriorates)</text>
+    <rect x="18" y="192" width="220" height="50" rx="8" fill="#713f12"/>
+    <text x="128" y="213" text-anchor="middle" fill="#fef08a" font-size="11" font-weight="700">TRADING BIAS:</text>
+    <text x="128" y="231" text-anchor="middle" fill="#ffffff" font-size="11">NOT on Lambi | Back Team Batting 1st</text>
+  </g>
+</svg>

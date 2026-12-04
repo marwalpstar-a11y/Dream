@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 390" width="100%" height="100%" style="background:#080c14; border-radius:16px; font-family:'Plus Jakarta Sans', system-ui, sans-serif;">
+  <rect width="900" height="390" rx="16" fill="#0a0e1c" stroke="rgba(168,85,247,0.35)" stroke-width="2"/>
+  <text x="450" y="42" text-anchor="middle" fill="#c084fc" font-size="21" font-weight="800">CRICKET BOWLING STATISTICS DECODED</text>
+  <text x="450" y="68" text-anchor="middle" fill="#94a3b8" font-size="13">How Economy Rate, Bowling Average &amp; Strike Rate Drive Live Match Odds</text>
+
+  <!-- Economy Rate -->
+  <g transform="translate(40, 100)">
+    <rect width="256" height="250" rx="12" fill="#0f172a" stroke="#10b981" stroke-width="1.5"/>
+    <text x="128" y="34" text-anchor="middle" fill="#34d399" font-size="16" font-weight="800">ECONOMY RATE (ER)</text>
+    <rect x="20" y="52" width="216" height="44" rx="8" fill="#065f46"/>
+    <text x="128" y="79" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="700">Runs Conceded / Overs Bowled</text>
+    <text x="20" y="124" fill="#cbd5e1" font-size="12">• T20 Elite: Under 7.00 RPO</text>
+    <text x="20" y="148" fill="#cbd5e1" font-size="12">• ODI Elite: Under 4.80 RPO</text>
+    <text x="20" y="172" fill="#cbd5e1" font-size="12">• Squeezes batters into risky shots</text>
+    <text x="20" y="196" fill="#cbd5e1" font-size="12">• Directly suppresses session lines</text>
+    <text x="128" y="232" text-anchor="middle" fill="#a7f3d0" font-size="11" font-weight="700">Lower Economy = Lower Opposition Par</text>
+  </g>
+
+  <!-- Bowling Average -->
+  <g transform="translate(322, 100)">
+    <rect width="256" height="250" rx="12" fill="#0f172a" stroke="#3b82f6" stroke-width="1.5"/>
+    <text x="128" y="34" text-anchor="middle" fill="#60a5fa" font-size="16" font-weight="800">BOWLING AVERAGE</text>
+    <rect x="20" y="52" width="216" height="44" rx="8" fill="#1e3a8a"/>
+    <text x="128" y="79" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="700">Runs Conceded / Wickets Taken</text>
+    <text x="20" y="124" fill="#cbd5e1" font-size="12">• Measures cost per wicket</text>
+    <text x="20" y="148" fill="#cbd5e1" font-size="12">• Test Elite: 20 - 24 | ODI: 22 - 27</text>
+    <text x="20" y="172" fill="#cbd5e1" font-size="12">• T20 Elite: Under 21.0</text>
+    <text x="20" y="196" fill="#cbd5e1" font-size="12">• Balances economy with wicket threat</text>
+    <text x="128" y="232" text-anchor="middle" fill="#93c5fd" font-size="11" font-weight="700">Lower Average = Higher Overall Efficiency</text>
+  </g>
+
+  <!-- Bowling Strike Rate -->
+  <g transform="translate(604, 100)">
+    <rect width="256" height="250" rx="12" fill="#0f172a" stroke="#facc15" stroke-width="1.5"/>
+    <text x="128" y="34" text-anchor="middle" fill="#facc15" font-size="16" font-weight="800">BOWLING STRIKE RATE</text>
+    <rect x="20" y="52" width="216" height="44" rx="8" fill="#854d0e"/>
+    <text x="128" y="79" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="700">Balls Bowled / Wickets Taken</text>
+    <text x="20" y="124" fill="#cbd5e1" font-size="12">• Balls required for 1 breakthrough</text>
+    <text x="20" y="148" fill="#cbd5e1" font-size="12">• Test Elite: &lt; 48 balls</text>
+    <text x="20" y="172" fill="#cbd5e1" font-size="12">• T20 Elite: 13 - 17 balls (Top Wicket-Taker)</text>
+    <text x="20" y="196" fill="#cbd5e1" font-size="12">• Drives massive live odds reversals</text>
+    <text x="128" y="232" text-anchor="middle" fill="#fef08a" font-size="11" font-weight="700">Key Signal For Middle-Over Wickets</text>
+  </g>
+</svg>
