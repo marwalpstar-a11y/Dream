@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" width="100%" height="100%" style="background:#080c14; border-radius:16px; font-family:'Plus Jakarta Sans', system-ui, sans-serif;">
+  <rect width="900" height="400" rx="16" fill="#0a0e1c" stroke="rgba(250,204,21,0.35)" stroke-width="2"/>
+  <text x="450" y="42" text-anchor="middle" fill="#facc15" font-size="21" font-weight="800">ONLINE CRICKET BETTING IN INDIA: STATE &amp; FEDERAL LEGAL MAP</text>
+  <text x="450" y="68" text-anchor="middle" fill="#94a3b8" font-size="13">Entry 34 State List Authority, Strict State Bans vs Unregulated / Regulated Zones</text>
+
+  <!-- Strict Prohibition States -->
+  <g transform="translate(40, 100)">
+    <rect width="256" height="260" rx="12" fill="#1f1116" stroke="#ef4444" stroke-width="1.5"/>
+    <rect width="256" height="42" rx="12" fill="#991b1b"/>
+    <text x="128" y="27" text-anchor="middle" fill="#ffffff" font-size="13.5" font-weight="800">STRICT STATE BANS</text>
+    <text x="18" y="72" fill="#fca5a5" font-size="12.5" font-weight="700">Explicit Online Money Bans:</text>
+    <text x="18" y="98" fill="#cbd5e1" font-size="12">• Telangana (2017 Amendment)</text>
+    <text x="18" y="122" fill="#cbd5e1" font-size="12">• Andhra Pradesh (2020 Ban)</text>
+    <text x="18" y="146" fill="#cbd5e1" font-size="12">• Tamil Nadu (Online Act)</text>
+    <text x="18" y="170" fill="#cbd5e1" font-size="12">• Assam &amp; Odisha (Strict Acts)</text>
+    <rect x="16" y="196" width="224" height="48" rx="8" fill="#450a0a"/>
+    <text x="128" y="216" text-anchor="middle" fill="#fecaca" font-size="11" font-weight="700">STRICT PROHIBITION ZONE</text>
+    <text x="128" y="233" text-anchor="middle" fill="#f87171" font-size="10.5">Even skill stakes heavily restricted</text>
+  </g>
+
+  <!-- Licensed / Specific Frameworks -->
+  <g transform="translate(322, 100)">
+    <rect width="256" height="260" rx="12" fill="#0d1f18" stroke="#10b981" stroke-width="1.5"/>
+    <rect width="256" height="42" rx="12" fill="#065f46"/>
+    <text x="128" y="27" text-anchor="middle" fill="#ffffff" font-size="13.5" font-weight="800">SPECIFIC STATE LICENSING</text>
+    <text x="18" y="72" fill="#34d399" font-size="12.5" font-weight="700">Targeted State Statutes:</text>
+    <text x="18" y="98" fill="#cbd5e1" font-size="12">• Sikkim (State Online Rules)</text>
+    <text x="18" y="122" fill="#cbd5e1" font-size="12">• Nagaland (Skill Gaming License)</text>
+    <text x="18" y="146" fill="#cbd5e1" font-size="12">• Goa &amp; Daman (Regulated)</text>
+    <text x="18" y="170" fill="#cbd5e1" font-size="12">• Maharashtra (Bombay Act)</text>
+    <rect x="16" y="196" width="224" height="48" rx="8" fill="#064e3b"/>
+    <text x="128" y="216" text-anchor="middle" fill="#a7f3d0" font-size="11" font-weight="700">STATE-BY-STATE COMPLIANCE</text>
+    <text x="128" y="233" text-anchor="middle" fill="#34d399" font-size="10.5">Subject to 18+ &amp; licensing terms</text>
+  </g>
+
+  <!-- Federal Tax, IT Act & Grey Zone -->
+  <g transform="translate(604, 100)">
+    <rect width="256" height="260" rx="12" fill="#0f172a" stroke="#facc15" stroke-width="1.5"/>
+    <rect width="256" height="42" rx="12" fill="#854d0e"/>
+    <text x="128" y="27" text-anchor="middle" fill="#ffffff" font-size="13.5" font-weight="800">CENTRAL IT, GST &amp; TDS</text>
+    <text x="18" y="72" fill="#facc15" font-size="12.5" font-weight="700">National Legal Touchpoints:</text>
+    <text x="18" y="98" fill="#cbd5e1" font-size="12">• Public Gambling Act 1867 (Physical)</text>
+    <text x="18" y="122" fill="#cbd5e1" font-size="12">• IT Rules &amp; Sec 69A Blocking</text>
+    <text x="18" y="146" fill="#cbd5e1" font-size="12">• Section 115BBJ / 194BA (30% Tax)</text>
+    <text x="18" y="170" fill="#cbd5e1" font-size="12">• FEMA Banking &amp; Cross-Border Rules</text>
+    <rect x="16" y="196" width="224" height="48" rx="8" fill="#713f12"/>
+    <text x="128" y="216" text-anchor="middle" fill="#fef08a" font-size="11" font-weight="700">ADVISORY NOTE</text>
+    <text x="128" y="233" text-anchor="middle" fill="#facc15" font-size="10.5">Educational guide — not legal advice</text>
+  </g>
+</svg>

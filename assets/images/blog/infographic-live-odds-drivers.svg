@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" width="100%" height="100%" style="background:#080c14; border-radius:16px; font-family:'Plus Jakarta Sans', system-ui, sans-serif;">
+  <rect width="900" height="400" rx="16" fill="#0a0e1c" stroke="rgba(16,185,129,0.4)" stroke-width="2"/>
+  <text x="450" y="42" text-anchor="middle" fill="#34d399" font-size="21" font-weight="800">WHY LIVE CRICKET BETTING ODDS CHANGE BEFORE &amp; DURING MATCHES</text>
+  <text x="450" y="68" text-anchor="middle" fill="#94a3b8" font-size="13">6 Core Market Triggers Moving Real-Time Exchange Liquidity &amp; Match Prices</text>
+
+  <g transform="translate(40, 98)">
+    <rect width="260" height="126" rx="10" fill="#0f172a" stroke="#facc15"/>
+    <text x="130" y="28" text-anchor="middle" fill="#facc15" font-size="13.5" font-weight="800">1. PRE-MATCH NEWS &amp; MONEY</text>
+    <text x="16" y="54" fill="#cbd5e1" font-size="11.5">• Injury rumors &amp; late squad drops</text>
+    <text x="16" y="76" fill="#cbd5e1" font-size="11.5">• Pitch curator reports (Red vs Black)</text>
+    <text x="16" y="98" fill="#cbd5e1" font-size="11.5">• Smart syndicate volume imbalances</text>
+  </g>
+  <g transform="translate(320, 98)">
+    <rect width="260" height="126" rx="10" fill="#0f172a" stroke="#38bdf8"/>
+    <text x="130" y="28" text-anchor="middle" fill="#38bdf8" font-size="13.5" font-weight="800">2. TOSS &amp; PLAYING XI SHOCKS</text>
+    <text x="16" y="54" fill="#cbd5e1" font-size="11.5">• Winning toss on heavy-dew venues</text>
+    <text x="16" y="76" fill="#cbd5e1" font-size="11.5">• Surprise Impact Player selections</text>
+    <text x="16" y="98" fill="#cbd5e1" font-size="11.5">• Immediate 6%–14% pre-ball repricing</text>
+  </g>
+  <g transform="translate(600, 98)">
+    <rect width="260" height="126" rx="10" fill="#0f172a" stroke="#ec4899"/>
+    <text x="130" y="28" text-anchor="middle" fill="#f472b6" font-size="13.5" font-weight="800">3. WICKET CLUSTERS IN-PLAY</text>
+    <text x="16" y="54" fill="#cbd5e1" font-size="11.5">• Instant 2-to-5s market suspension</text>
+    <text x="16" y="76" fill="#cbd5e1" font-size="11.5">• Key set batter out = 12–25 tick jump</text>
+    <text x="16" y="98" fill="#cbd5e1" font-size="11.5">• Lower batting depth exposes tail-end</text>
+  </g>
+
+  <g transform="translate(40, 244)">
+    <rect width="260" height="126" rx="10" fill="#0f172a" stroke="#10b981"/>
+    <text x="130" y="28" text-anchor="middle" fill="#34d399" font-size="13.5" font-weight="800">4. BOWLER QUOTA DEPLETION</text>
+    <text x="16" y="54" fill="#cbd5e1" font-size="11.5">• Premier death bowler finishes Over 4</text>
+    <text x="16" y="76" fill="#cbd5e1" font-size="11.5">• Part-time 6th bowler forced in Ov 18</text>
+    <text x="16" y="98" fill="#cbd5e1" font-size="11.5">• Required rate vs matchup drift</text>
+  </g>
+  <g transform="translate(320, 244)">
+    <rect width="260" height="126" rx="10" fill="#0f172a" stroke="#a855f7"/>
+    <text x="130" y="28" text-anchor="middle" fill="#c084fc" font-size="13.5" font-weight="800">5. DEW &amp; RAIN (DLS PAR)</text>
+    <text x="16" y="54" fill="#cbd5e1" font-size="11.5">• Evening dew neutralizes spin grip</text>
+    <text x="16" y="76" fill="#cbd5e1" font-size="11.5">• Cloud cover creates sudden swing</text>
+    <text x="16" y="98" fill="#cbd5e1" font-size="11.5">• DLS Par advantage flips favorite</text>
+  </g>
+  <g transform="translate(600, 244)">
+    <rect width="260" height="126" rx="10" fill="#0f172a" stroke="#f59e0b"/>
+    <text x="130" y="28" text-anchor="middle" fill="#fbbf24" font-size="13.5" font-weight="800">6. ALGORITHM &amp; TRADER HEDGING</text>
+    <text x="16" y="54" fill="#cbd5e1" font-size="11.5">• Live ball-by-ball win probability bots</text>
+    <text x="16" y="76" fill="#cbd5e1" font-size="11.5">• Crowd overreaction to lucky boundaries</text>
+    <text x="16" y="98" fill="#cbd5e1" font-size="11.5">• Profit-booking Lay pressure late</text>
+  </g>
+</svg>

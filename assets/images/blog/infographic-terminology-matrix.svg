@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" width="100%" height="100%" style="background:#080c14; border-radius:16px; font-family:'Plus Jakarta Sans', system-ui, sans-serif;">
+  <rect width="900" height="400" rx="16" fill="#0a0e1c" stroke="rgba(250,204,21,0.35)" stroke-width="2"/>
+  <text x="450" y="42" text-anchor="middle" fill="#facc15" font-size="21" font-weight="800">CORE CRICKET BETTING ID TERMINOLOGY MATRIX</text>
+  <text x="450" y="68" text-anchor="middle" fill="#94a3b8" font-size="13">Quick Reference: Back, Lay, Odds, Fancy &amp; Session Market Mechanics and Risks</text>
+
+  <g transform="translate(36, 98)">
+    <rect width="160" height="260" rx="12" fill="#0e1e38" stroke="#3b82f6"/>
+    <text x="80" y="34" text-anchor="middle" fill="#60a5fa" font-size="15" font-weight="800">BACK</text>
+    <text x="80" y="56" text-anchor="middle" fill="#93c5fd" font-size="11">(Lagai / Blue Box)</text>
+    <text x="12" y="92" fill="#cbd5e1" font-size="11.5">Betting FOR outcome</text>
+    <text x="12" y="114" fill="#cbd5e1" font-size="11.5">to happen.</text>
+    <text x="12" y="150" fill="#a7f3d0" font-size="11" font-weight="700">Risk:</text>
+    <text x="12" y="168" fill="#94a3b8" font-size="11">Capped at your Stake.</text>
+    <text x="12" y="200" fill="#a7f3d0" font-size="11" font-weight="700">Payout:</text>
+    <text x="12" y="218" fill="#94a3b8" font-size="11">Stake &times; (Odds - 1)</text>
+  </g>
+
+  <g transform="translate(206, 98)">
+    <rect width="160" height="260" rx="12" fill="#2a101f" stroke="#ec4899"/>
+    <text x="80" y="34" text-anchor="middle" fill="#f472b6" font-size="15" font-weight="800">LAY</text>
+    <text x="80" y="56" text-anchor="middle" fill="#fbcfe8" font-size="11">(Khai / Pink Box)</text>
+    <text x="12" y="92" fill="#cbd5e1" font-size="11.5">Betting AGAINST an</text>
+    <text x="12" y="114" fill="#cbd5e1" font-size="11.5">outcome happening.</text>
+    <text x="12" y="150" fill="#fca5a5" font-size="11" font-weight="700">Risk (Liability):</text>
+    <text x="12" y="168" fill="#94a3b8" font-size="11">Stake &times; (Odds - 1).</text>
+    <text x="12" y="200" fill="#fca5a5" font-size="11" font-weight="700">Danger:</text>
+    <text x="12" y="218" fill="#94a3b8" font-size="11">Never lay high odds!</text>
+  </g>
+
+  <g transform="translate(376, 98)">
+    <rect width="160" height="260" rx="12" fill="#0f172a" stroke="#facc15"/>
+    <text x="80" y="34" text-anchor="middle" fill="#facc15" font-size="15" font-weight="800">ODDS</text>
+    <text x="80" y="56" text-anchor="middle" fill="#fef08a" font-size="11">(Decimal / Paise)</text>
+    <text x="12" y="92" fill="#cbd5e1" font-size="11.5">Price &amp; implied win</text>
+    <text x="12" y="114" fill="#cbd5e1" font-size="11.5">probability tracker.</text>
+    <text x="12" y="150" fill="#fef08a" font-size="11" font-weight="700">Conversion:</text>
+    <text x="12" y="168" fill="#94a3b8" font-size="11">1.45 = 45 Paise Fav.</text>
+    <text x="12" y="200" fill="#fef08a" font-size="11" font-weight="700">Win Chance:</text>
+    <text x="12" y="218" fill="#94a3b8" font-size="11">(1 / Odds) &times; 100</text>
+  </g>
+
+  <g transform="translate(546, 98)">
+    <rect width="160" height="260" rx="12" fill="#0f172a" stroke="#a855f7"/>
+    <text x="80" y="34" text-anchor="middle" fill="#c084fc" font-size="15" font-weight="800">FANCY</text>
+    <text x="80" y="56" text-anchor="middle" fill="#e9d5ff" font-size="11">(Prop Line Markets)</text>
+    <text x="12" y="92" fill="#cbd5e1" font-size="11.5">Side events: Player</text>
+    <text x="12" y="114" fill="#cbd5e1" font-size="11.5">runs, 4s, 6s, FOW.</text>
+    <text x="12" y="150" fill="#d8b4fe" font-size="11" font-weight="700">Settlement:</text>
+    <text x="12" y="168" fill="#94a3b8" font-size="11">Strict YES / NOT</text>
+    <text x="12" y="200" fill="#d8b4fe" font-size="11" font-weight="700">Risk Note:</text>
+    <text x="12" y="218" fill="#94a3b8" font-size="11">Exact line cutoffs!</text>
+  </g>
+
+  <g transform="translate(716, 98)">
+    <rect width="150" height="260" rx="12" fill="#0b2219" stroke="#10b981"/>
+    <text x="75" y="34" text-anchor="middle" fill="#34d399" font-size="15" font-weight="800">SESSION</text>
+    <text x="75" y="56" text-anchor="middle" fill="#a7f3d0" font-size="11">(6/10/15/20 Lambi)</text>
+    <text x="12" y="92" fill="#cbd5e1" font-size="11.5">Team runs inside</text>
+    <text x="12" y="114" fill="#cbd5e1" font-size="11.5">an over block.</text>
+    <text x="12" y="150" fill="#6ee7b7" font-size="11" font-weight="700">Example:</text>
+    <text x="12" y="168" fill="#94a3b8" font-size="11">6-Ov PP 48/49 Runs</text>
+    <text x="12" y="200" fill="#6ee7b7" font-size="11" font-weight="700">Risk Note:</text>
+    <text x="12" y="218" fill="#94a3b8" font-size="11">Voided if rain cuts</text>
+  </g>
+</svg>

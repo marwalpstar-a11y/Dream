@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" width="100%" height="100%" style="background:#080c14; border-radius:16px; font-family:'Plus Jakarta Sans', system-ui, sans-serif;">
+  <rect width="900" height="400" rx="16" fill="#0a0e1c" stroke="rgba(59,130,246,0.4)" stroke-width="2"/>
+  <text x="450" y="42" text-anchor="middle" fill="#ffffff" font-size="21" font-weight="800">HOW A CRICKET BETTING EXCHANGE ORDER BOOK MATCHES TRADES</text>
+  <text x="450" y="68" text-anchor="middle" fill="#94a3b8" font-size="13">Buyers (Backers) &amp; Sellers (Layers) Trade Directly With Zero House Conflict</text>
+
+  <!-- Buyer Side -->
+  <g transform="translate(40, 105)">
+    <rect width="235" height="245" rx="12" fill="#0e1e38" stroke="#3b82f6" stroke-width="1.5"/>
+    <text x="117" y="34" text-anchor="middle" fill="#60a5fa" font-size="15" font-weight="800">TRADER A (BACKER)</text>
+    <text x="18" y="68" fill="#cbd5e1" font-size="12">Clicks Blue Box @ 1.80</text>
+    <text x="18" y="92" fill="#cbd5e1" font-size="12">Stakes: ₹10,000 ON India</text>
+    <text x="18" y="122" fill="#93c5fd" font-size="12">• Wins ₹8,000 if India wins</text>
+    <text x="18" y="146" fill="#93c5fd" font-size="12">• Risks ₹10,000 if India loses</text>
+    <rect x="18" y="178" width="199" height="48" rx="8" fill="#1e3a8a"/>
+    <text x="117" y="200" text-anchor="middle" fill="#ffffff" font-size="11.5" font-weight="700">Escrow Deposit Locked:</text>
+    <text x="117" y="217" text-anchor="middle" fill="#bfdbfe" font-size="12" font-weight="800">₹10,000 Stake Held</text>
+  </g>
+
+  <!-- Exchange Matching Engine Center -->
+  <g transform="translate(305, 105)">
+    <rect width="290" height="245" rx="12" fill="#0f172a" stroke="#facc15" stroke-width="2"/>
+    <text x="145" y="34" text-anchor="middle" fill="#facc15" font-size="15" font-weight="800">EXCHANGE ENGINE</text>
+    <rect x="20" y="54" width="250" height="44" rx="8" fill="#1e293b"/>
+    <text x="145" y="73" text-anchor="middle" fill="#34d399" font-size="12" font-weight="700">MATCHED LIQUIDITY: ₹18,000 POT</text>
+    <text x="145" y="90" text-anchor="middle" fill="#94a3b8" font-size="10.5">(₹10,000 Stake + ₹8,000 Liability)</text>
+    <text x="20" y="124" fill="#cbd5e1" font-size="12">1. Zero house position risk</text>
+    <text x="20" y="148" fill="#cbd5e1" font-size="12">2. Instant sub-second order matching</text>
+    <text x="20" y="172" fill="#cbd5e1" font-size="12">3. Neutral 1%–2% net win fee only</text>
+    <rect x="20" y="192" width="250" height="36" rx="6" fill="#064e3b"/>
+    <text x="145" y="215" text-anchor="middle" fill="#a7f3d0" font-size="11.5" font-weight="700">100% Solvency Guaranteed By Escrow</text>
+  </g>
+
+  <!-- Seller Side -->
+  <g transform="translate(625, 105)">
+    <rect width="235" height="245" rx="12" fill="#2a101f" stroke="#ec4899" stroke-width="1.5"/>
+    <text x="117" y="34" text-anchor="middle" fill="#f472b6" font-size="15" font-weight="800">TRADER B (LAYER)</text>
+    <text x="18" y="68" fill="#cbd5e1" font-size="12">Clicks Pink Box @ 1.80</text>
+    <text x="18" y="92" fill="#cbd5e1" font-size="12">Accepts ₹10,000 AGAINST</text>
+    <text x="18" y="122" fill="#fbcfe8" font-size="12">• Wins ₹10,000 if India loses</text>
+    <text x="18" y="146" fill="#fbcfe8" font-size="12">• Pays ₹8,000 liability if wins</text>
+    <rect x="18" y="178" width="199" height="48" rx="8" fill="#831843"/>
+    <text x="117" y="200" text-anchor="middle" fill="#ffffff" font-size="11.5" font-weight="700">Escrow Liability Locked:</text>
+    <text x="117" y="217" text-anchor="middle" fill="#fbcfe8" font-size="12" font-weight="800">₹8,000 Liability Held</text>
+  </g>
+</svg>
