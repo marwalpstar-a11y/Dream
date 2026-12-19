@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" width="100%" height="100%" style="background:#080c14; border-radius:16px; font-family:'Plus Jakarta Sans', system-ui, sans-serif;">
+  <rect width="900" height="400" rx="16" fill="#0a0e1c" stroke="rgba(56,189,248,0.35)" stroke-width="2"/>
+  <text x="450" y="40" text-anchor="middle" fill="#38bdf8" font-size="20" font-weight="800">MARKET-BY-MARKET VOID vs SETTLEMENT MATRIX</text>
+  <text x="450" y="64" text-anchor="middle" fill="#94a3b8" font-size="13">Unconditionally Determined Markets Still Settle Even If Match Ends Early in Rain</text>
+
+  <g transform="translate(40, 92)">
+    <rect width="820" height="44" rx="8" fill="#131c31"/>
+    <text x="20" y="27" fill="#facc15" font-size="13" font-weight="800">MARKET TYPE</text>
+    <text x="255" y="27" fill="#facc15" font-size="13" font-weight="800">IF 0 BALLS / NO RESULT</text>
+    <text x="510" y="27" fill="#facc15" font-size="13" font-weight="800">IF COMPLETED BEFORE RAIN</text>
+    <text x="720" y="27" fill="#facc15" font-size="13" font-weight="800">EXPOSURE ACTION</text>
+  </g>
+
+  <g transform="translate(40, 148)">
+    <rect width="820" height="48" rx="8" fill="#0e1424" stroke="rgba(255,255,255,0.08)"/>
+    <text x="20" y="29" fill="#ffffff" font-size="13" font-weight="700">Match Odds (Winner)</text>
+    <text x="255" y="29" fill="#f87171" font-size="12.5" font-weight="700">VOID (100% Refund)</text>
+    <text x="510" y="29" fill="#34d399" font-size="12.5" font-weight="700">DLS / Official Result Stands</text>
+    <text x="720" y="29" fill="#cbd5e1" font-size="12">Instant Release</text>
+  </g>
+
+  <g transform="translate(40, 206)">
+    <rect width="820" height="48" rx="8" fill="#0e1424" stroke="rgba(255,255,255,0.08)"/>
+    <text x="20" y="29" fill="#ffffff" font-size="13" font-weight="700">6-Over / 10-Over Session</text>
+    <text x="255" y="29" fill="#f87171" font-size="12.5" font-weight="700">VOID if Cut Short</text>
+    <text x="510" y="29" fill="#34d399" font-size="12.5" font-weight="700">SETTLED if Over 6/10 Finished</text>
+    <text x="720" y="29" fill="#cbd5e1" font-size="12">Net P&amp;L Posted</text>
+  </g>
+
+  <g transform="translate(40, 264)">
+    <rect width="820" height="48" rx="8" fill="#0e1424" stroke="rgba(255,255,255,0.08)"/>
+    <text x="20" y="29" fill="#ffffff" font-size="13" font-weight="700">20-Over Lambi / Total Runs</text>
+    <text x="255" y="29" fill="#f87171" font-size="12.5" font-weight="700">VOID if Overs Reduced</text>
+    <text x="510" y="29" fill="#34d399" font-size="12.5" font-weight="700">SETTLED Only at Full Quota</text>
+    <text x="720" y="29" fill="#cbd5e1" font-size="12">Zero Penalty</text>
+  </g>
+
+  <g transform="translate(40, 322)">
+    <rect width="820" height="48" rx="8" fill="#0e1424" stroke="rgba(255,255,255,0.08)"/>
+    <text x="20" y="29" fill="#ffffff" font-size="13" font-weight="700">Fall of Next Wicket / Batter</text>
+    <text x="255" y="29" fill="#f87171" font-size="12.5" font-weight="700">VOID if Wicket Didn't Fall</text>
+    <text x="510" y="29" fill="#34d399" font-size="12.5" font-weight="700">SETTLED if Already Out</text>
+    <text x="720" y="29" fill="#cbd5e1" font-size="12">Verified by Desk</text>
+  </g>
+</svg>

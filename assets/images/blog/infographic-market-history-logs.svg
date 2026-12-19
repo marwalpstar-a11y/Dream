@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" width="100%" height="100%" style="background:#080c14; border-radius:16px; font-family:'Plus Jakarta Sans', system-ui, sans-serif;">
+  <rect width="900" height="400" rx="16" fill="#0a0e1c" stroke="rgba(16,185,129,0.4)" stroke-width="2"/>
+  <text x="450" y="40" text-anchor="middle" fill="#34d399" font-size="20" font-weight="800">ANATOMY OF CRICKET BETTING ID MARKET HISTORY</text>
+  <text x="450" y="64" text-anchor="middle" fill="#94a3b8" font-size="13">4 Core Audit Tabs Inside Every Exchange Account: Match Records, Bet Logs, P&amp;L &amp; Statements</text>
+
+  <g transform="translate(35, 92)">
+    <rect width="195" height="268" rx="12" fill="#0e1628" stroke="#38bdf8" stroke-width="1.5"/>
+    <rect width="195" height="40" rx="12" fill="#0369a1"/>
+    <text x="97" y="25" text-anchor="middle" fill="#fff" font-size="13" font-weight="800">1. CURRENT BETS</text>
+    <text x="14" y="68" fill="#7dd3fc" font-size="12" font-weight="700">Live Open Positions</text>
+    <text x="14" y="94" fill="#cbd5e1" font-size="11.5">• Matched vs Unmatched</text>
+    <text x="14" y="116" fill="#cbd5e1" font-size="11.5">• Exact Timestamp &amp; IP</text>
+    <text x="14" y="138" fill="#cbd5e1" font-size="11.5">• Locked Stake / Liability</text>
+    <text x="14" y="160" fill="#cbd5e1" font-size="11.5">• Cancel Unmatched Here</text>
+    <rect x="14" y="196" width="167" height="52" rx="8" fill="#082f49"/>
+    <text x="97" y="218" text-anchor="middle" fill="#bae6fd" font-size="11" font-weight="700">REAL-TIME EXPOSURE</text>
+    <text x="97" y="236" text-anchor="middle" fill="#38bdf8" font-size="11">Active Until Settlement</text>
+  </g>
+
+  <g transform="translate(246, 92)">
+    <rect width="195" height="268" rx="12" fill="#131628" stroke="#a855f7" stroke-width="1.5"/>
+    <rect width="195" height="40" rx="12" fill="#6d28d9"/>
+    <text x="97" y="25" text-anchor="middle" fill="#fff" font-size="13" font-weight="800">2. BET HISTORY</text>
+    <text x="14" y="68" fill="#d8b4fe" font-size="12" font-weight="700">Previous Match Archive</text>
+    <text x="14" y="94" fill="#cbd5e1" font-size="11.5">• Settled, Void &amp; Lapsed</text>
+    <text x="14" y="116" fill="#cbd5e1" font-size="11.5">• Exact Odds Executed</text>
+    <text x="14" y="138" fill="#cbd5e1" font-size="11.5">• Back (Lagai) / Lay (Khai)</text>
+    <text x="14" y="160" fill="#cbd5e1" font-size="11.5">• Session Run Print Score</text>
+    <rect x="14" y="196" width="167" height="52" rx="8" fill="#2e1065"/>
+    <text x="97" y="218" text-anchor="middle" fill="#e9d5ff" font-size="11" font-weight="700">TICKET AUDIT TRAIL</text>
+    <text x="97" y="236" text-anchor="middle" fill="#c084fc" font-size="11">Filter by Sport &amp; Date</text>
+  </g>
+
+  <g transform="translate(457, 92)">
+    <rect width="195" height="268" rx="12" fill="#0d1b24" stroke="#10b981" stroke-width="1.5"/>
+    <rect width="195" height="40" rx="12" fill="#047857"/>
+    <text x="97" y="25" text-anchor="middle" fill="#fff" font-size="13" font-weight="800">3. PROFIT &amp; LOSS</text>
+    <text x="14" y="68" fill="#6ee7b7" font-size="12" font-weight="700">Market-Wise Net Summary</text>
+    <text x="14" y="94" fill="#cbd5e1" font-size="11.5">• Gross Event Winnings</text>
+    <text x="14" y="116" fill="#cbd5e1" font-size="11.5">• Exchange Commission %</text>
+    <text x="14" y="138" fill="#cbd5e1" font-size="11.5">• Net Credited P&amp;L</text>
+    <text x="14" y="160" fill="#cbd5e1" font-size="11.5">• Sport &amp; League Breakdown</text>
+    <rect x="14" y="196" width="167" height="52" rx="8" fill="#064e3b"/>
+    <text x="97" y="218" text-anchor="middle" fill="#a7f3d0" font-size="11" font-weight="700">STRATEGY REVIEW</text>
+    <text x="97" y="236" text-anchor="middle" fill="#34d399" font-size="11">Spot ROI &amp; Leaks Clearly</text>
+  </g>
+
+  <g transform="translate(668, 92)">
+    <rect width="195" height="268" rx="12" fill="#181410" stroke="#facc15" stroke-width="1.5"/>
+    <rect width="195" height="40" rx="12" fill="#a16207"/>
+    <text x="97" y="25" text-anchor="middle" fill="#fff" font-size="13" font-weight="800">4. STATEMENT</text>
+    <text x="14" y="68" fill="#fde047" font-size="12" font-weight="700">Running Cash Ledger</text>
+    <text x="14" y="94" fill="#cbd5e1" font-size="11.5">• Deposit Credits (UTR)</text>
+    <text x="14" y="116" fill="#cbd5e1" font-size="11.5">• Withdrawal Debits (IMPS)</text>
+    <text x="14" y="138" fill="#cbd5e1" font-size="11.5">• Market Settlement Rows</text>
+    <text x="14" y="160" fill="#cbd5e1" font-size="11.5">• Opening -&gt; Closing Bal</text>
+    <rect x="14" y="196" width="167" height="52" rx="8" fill="#422006"/>
+    <text x="97" y="218" text-anchor="middle" fill="#fef08a" font-size="11" font-weight="700">ZERO DISCREPANCY</text>
+    <text x="97" y="236" text-anchor="middle" fill="#facc15" font-size="11">Every Rupee Accounted</text>
+  </g>
+</svg>
