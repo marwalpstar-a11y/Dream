@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" width="100%" height="100%" style="background:#080c14; border-radius:16px; font-family:'Plus Jakarta Sans', system-ui, sans-serif;">
+  <rect width="900" height="400" rx="16" fill="#0a0e1c" stroke="rgba(56,189,248,0.35)" stroke-width="2"/>
+  <text x="450" y="40" text-anchor="middle" fill="#38bdf8" font-size="20" font-weight="800">IND vs SL 2ND T20I: PITCH, PHASE &amp; LIVE MARKET DYNAMICS</text>
+  <text x="450" y="64" text-anchor="middle" fill="#94a3b8" font-size="13">How Powerplay Overs, Middle-Overs Spin &amp; Dew Shift Live Exchange Pricing</text>
+
+  <g transform="translate(34, 92)">
+    <rect width="262" height="270" rx="14" fill="#0e1628" stroke="#38bdf8" stroke-width="1.5"/>
+    <rect width="262" height="42" rx="14" fill="#0284c7"/>
+    <text x="131" y="27" text-anchor="middle" fill="#fff" font-size="14" font-weight="800">POWERPLAY (OVERS 1–6)</text>
+    <text x="16" y="72" fill="#7dd3fc" font-size="12.5" font-weight="700">New Ball Pace vs Aggression</text>
+    <text x="16" y="96" fill="#cbd5e1" font-size="11.5">• Par 6-Over Range: 48–56 Runs</text>
+    <text x="16" y="118" fill="#cbd5e1" font-size="11.5">• Early Swing Window: Overs 1–2</text>
+    <text x="16" y="140" fill="#cbd5e1" font-size="11.5">• 2 Wickets = Rapid Odds Drift</text>
+    <text x="16" y="162" fill="#cbd5e1" font-size="11.5">• Zero-Wicket 60/0 = Heavy Back</text>
+    <rect x="16" y="198" width="230" height="52" rx="8" fill="#082f49"/>
+    <text x="131" y="220" text-anchor="middle" fill="#bae6fd" font-size="11.5" font-weight="700">EXCHANGE VOLATILITY</text>
+    <text x="131" y="238" text-anchor="middle" fill="#38bdf8" font-size="11">Highest Session Line Repricing</text>
+  </g>
+
+  <g transform="translate(319, 92)">
+    <rect width="262" height="270" rx="14" fill="#131628" stroke="#facc15" stroke-width="1.5"/>
+    <rect width="262" height="42" rx="14" fill="#a16207"/>
+    <text x="131" y="27" text-anchor="middle" fill="#fff" font-size="14" font-weight="800">MIDDLE OVERS (7–15)</text>
+    <text x="16" y="72" fill="#fde047" font-size="12.5" font-weight="700">Spin Chokehold &amp; Matchups</text>
+    <text x="16" y="96" fill="#cbd5e1" font-size="11.5">• SL Wrist/Mystery Spin Threat</text>
+    <text x="16" y="118" fill="#cbd5e1" font-size="11.5">• Left-Right Batting Pairs Key</text>
+    <text x="16" y="140" fill="#cbd5e1" font-size="11.5">• Boundary Drought = Lay Surge</text>
+    <text x="16" y="162" fill="#cbd5e1" font-size="11.5">• 10-Over &amp; 15-Over Par Shifts</text>
+    <rect x="16" y="198" width="230" height="52" rx="8" fill="#422006"/>
+    <text x="131" y="220" text-anchor="middle" fill="#fef08a" font-size="11.5" font-weight="700">TRADING WINDOW</text>
+    <text x="131" y="238" text-anchor="middle" fill="#facc15" font-size="11">Optimal Both-Side Green Book Zone</text>
+  </g>
+
+  <g transform="translate(604, 92)">
+    <rect width="262" height="270" rx="14" fill="#0d1b24" stroke="#10b981" stroke-width="1.5"/>
+    <rect width="262" height="42" rx="14" fill="#047857"/>
+    <text x="131" y="27" text-anchor="middle" fill="#fff" font-size="14" font-weight="800">DEATH &amp; DEW (16–20)</text>
+    <text x="16" y="72" fill="#34d399" font-size="12.5" font-weight="700">Yorkers, Hitters &amp; Wet Ball</text>
+    <text x="16" y="96" fill="#cbd5e1" font-size="11.5">• Evening Dew Aids Chasers</text>
+    <text x="16" y="118" fill="#cbd5e1" font-size="11.5">• Par 1st-Innings Target: 175–190</text>
+    <text x="16" y="140" fill="#cbd5e1" font-size="11.5">• Bowler Quota Remaining Critical</text>
+    <text x="16" y="162" fill="#cbd5e1" font-size="11.5">• Tight Chases Swing Odds 1.25–4.0</text>
+    <rect x="16" y="198" width="230" height="52" rx="8" fill="#064e3b"/>
+    <text x="131" y="220" text-anchor="middle" fill="#a7f3d0" font-size="11.5" font-weight="700">LIVE UPDATES FACTOR</text>
+    <text x="131" y="238" text-anchor="middle" fill="#34d399" font-size="11">Toss &amp; Humidity Drive Chasing Bias</text>
+  </g>
+</svg>
