@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" width="100%" height="100%" style="background:#080c14; border-radius:16px; font-family:'Plus Jakarta Sans', system-ui, sans-serif;">
+  <rect width="900" height="400" rx="16" fill="#0a0e1c" stroke="rgba(250,204,21,0.35)" stroke-width="2"/>
+  <text x="450" y="40" text-anchor="middle" fill="#facc15" font-size="20" font-weight="800">SHAFALI VERMA: HISTORIC 1,000 T20I RUNS MILESTONE (2026)</text>
+  <text x="450" y="64" text-anchor="middle" fill="#94a3b8" font-size="13">First Woman Cricketer in History to Cross 1,000 T20I Runs in a Single Calendar Year</text>
+
+  <g transform="translate(34, 94)">
+    <rect width="262" height="270" rx="14" fill="#0e1628" stroke="#38bdf8" stroke-width="1.5"/>
+    <rect width="262" height="42" rx="14" fill="#0284c7"/>
+    <text x="131" y="27" text-anchor="middle" fill="#fff" font-size="14" font-weight="800">CALENDAR MILESTONE</text>
+    <text x="131" y="92" text-anchor="middle" fill="#38bdf8" font-size="38" font-weight="900">1,000+</text>
+    <text x="131" y="118" text-anchor="middle" fill="#e2e8f0" font-size="13" font-weight="700">Women's T20I Runs in 2026</text>
+    <text x="20" y="152" fill="#cbd5e1" font-size="12">• Achieved on Dec 26, 2026</text>
+    <text x="20" y="174" fill="#cbd5e1" font-size="12">• Venue: Willowmoore Park, Benoni</text>
+    <rect x="16" y="200" width="230" height="50" rx="8" fill="#082f49"/>
+    <text x="131" y="221" text-anchor="middle" fill="#bae6fd" font-size="11.5" font-weight="700">HISTORIC BENCHMARK</text>
+    <text x="131" y="239" text-anchor="middle" fill="#38bdf8" font-size="11">All-Time First in Women's T20Is</text>
+  </g>
+
+  <g transform="translate(319, 94)">
+    <rect width="262" height="270" rx="14" fill="#0d1b24" stroke="#10b981" stroke-width="1.5"/>
+    <rect width="262" height="42" rx="14" fill="#047857"/>
+    <text x="131" y="27" text-anchor="middle" fill="#fff" font-size="14" font-weight="800">MATCH-WINNING KNOCK</text>
+    <text x="131" y="92" text-anchor="middle" fill="#34d399" font-size="38" font-weight="900">61* (45)</text>
+    <text x="131" y="118" text-anchor="middle" fill="#e2e8f0" font-size="13" font-weight="700">Unbeaten Chase Anchor</text>
+    <text x="20" y="152" fill="#cbd5e1" font-size="12">• India Chased 159/5 in 17.3 Overs</text>
+    <text x="20" y="174" fill="#cbd5e1" font-size="12">• Strike Rate: 135.56 Under Pressure</text>
+    <rect x="16" y="200" width="230" height="50" rx="8" fill="#064e3b"/>
+    <text x="131" y="221" text-anchor="middle" fill="#a7f3d0" font-size="11.5" font-weight="700">SERIES IMPACT</text>
+    <text x="131" y="239" text-anchor="middle" fill="#34d399" font-size="11">India Women Take 1–0 Lead</text>
+  </g>
+
+  <g transform="translate(604, 94)">
+    <rect width="262" height="270" rx="14" fill="#181410" stroke="#facc15" stroke-width="1.5"/>
+    <rect width="262" height="42" rx="14" fill="#a16207"/>
+    <text x="131" y="27" text-anchor="middle" fill="#fff" font-size="14" font-weight="800">POWERPLAY STRENGTHS</text>
+    <text x="16" y="76" fill="#fde047" font-size="12.5" font-weight="700">Why Oppositions Fear Her:</text>
+    <text x="16" y="102" fill="#cbd5e1" font-size="11.5">• Relentless Overs 1–6 Boundary Pace</text>
+    <text x="16" y="124" fill="#cbd5e1" font-size="11.5">• Clean Range vs Both Pace &amp; Spin</text>
+    <text x="16" y="146" fill="#cbd5e1" font-size="11.5">• Composed Chase Pacing at Benoni</text>
+    <text x="16" y="168" fill="#cbd5e1" font-size="11.5">• Flips Early Momentum Instantly</text>
+    <rect x="16" y="200" width="230" height="50" rx="8" fill="#422006"/>
+    <text x="131" y="221" text-anchor="middle" fill="#fef08a" font-size="11.5" font-weight="700">TEAM INDIA FOUNDATION</text>
+    <text x="131" y="239" text-anchor="middle" fill="#facc15" font-size="11">Fearless Opening Blueprint</text>
+  </g>
+</svg>
