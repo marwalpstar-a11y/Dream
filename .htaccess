@@ -15,8 +15,8 @@ ServerSignature Off
   RewriteBase /
 
   # A. Redirect bare root / (any protocol/host) in a single hop to canonical /index.html
-  RewriteCond %{THE_REQUEST} ^[A-Z]{3,9}\ /\ HTTP/ [NC]
-  RewriteRule ^$ https://dreamexchwork.live/index.html [L,R=301]
+  RewriteCond %{THE_REQUEST} ^[A-Z]{3,9}\ /(\?[^\s]*)?\s+HTTP/ [NC]
+  RewriteRule ^$ https://dreamexchwork.live/index.html [L,R=301,QSA]
 
   # B. Redirect /index.php to canonical /index.html
   RewriteCond %{THE_REQUEST} ^[A-Z]{3,9}\ /index\.php[\s?] [NC]
@@ -26,25 +26,25 @@ ServerSignature Off
   RewriteCond %{THE_REQUEST} ^[A-Z]{3,9}\ /blog/?[\s?] [NC]
   RewriteRule ^blog/?$ https://dreamexchwork.live/blog.html [L,R=301,QSA]
 
-  # D. Force Non-WWW (Redirect all www.dreamexchwork.live to https://dreamexchwork.live)
+  # D. Redirect extensionless article/page paths (with optional trailing slash) in a single hop to canonical .html
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteCond %{DOCUMENT_ROOT}/$1.html -f
+  RewriteRule ^([^.]+?)/?$ https://dreamexchwork.live/$1.html [L,R=301,QSA]
+
+  # E. Force Non-WWW (Redirect all www.dreamexchwork.live to https://dreamexchwork.live)
   RewriteCond %{HTTP_HOST} ^www\. [NC]
   RewriteRule ^(.*)$ https://dreamexchwork.live/$1 [L,R=301]
 
-  # E. Force HTTPS Protocol
+  # F. Force HTTPS Protocol
   RewriteCond %{HTTPS} off
   RewriteCond %{HTTP:X-Forwarded-Proto} !https
   RewriteRule ^(.*)$ https://dreamexchwork.live/$1 [L,R=301]
 
-  # F. Remove trailing slashes for non-directories
+  # G. Remove trailing slashes for non-directories
   RewriteCond %{REQUEST_FILENAME} !-d
   RewriteCond %{REQUEST_URI} (.+)/$
   RewriteRule ^ %1 [L,R=301]
-
-  # G. Clean URLs for extensionless article paths (excluding /blog handled above)
-  RewriteCond %{REQUEST_FILENAME} !-f
-  RewriteCond %{REQUEST_FILENAME} !-d
-  RewriteCond %{REQUEST_FILENAME}.html -f
-  RewriteRule ^(.*)$ $1.html [L,QSA]
 
   # H. Auto-serve WebP if supported by client browser and .webp file exists on disk
   RewriteCond %{HTTP_ACCEPT} image/webp
