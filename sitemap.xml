@@ -9,7 +9,7 @@
 
   <!-- Core Pages -->
   <url>
-    <loc>https://dreamexchwork.live/</loc>
+    <loc>https://dreamexchwork.live/index.html</loc>
     <lastmod>2026-11-19T18:00:00+05:30</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
@@ -20,7 +20,7 @@
   </url>
 
   <url>
-    <loc>https://dreamexchwork.live/blog</loc>
+    <loc>https://dreamexchwork.live/blog.html</loc>
     <lastmod>2026-11-19T18:00:00+05:30</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.95</priority>
